@@ -3,6 +3,7 @@ import { getHistorical, formatTicker } from '@/lib/providers';
 import { runBacktest } from '@/lib/indicators';
 import { cachedHistorical } from '@/lib/cache';
 
+export const runtime = 'nodejs';
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
