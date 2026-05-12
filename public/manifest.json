@@ -1,0 +1,11 @@
+{
+  "name": "TICKR - Stock Analysis Terminal",
+  "short_name": "TICKR",
+  "description": "Real-time stock analysis untuk pasar IDX & global",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e0d",
+  "theme_color": "#0a0e0d",
+  "orientation": "any",
+  "icons": []
+}
