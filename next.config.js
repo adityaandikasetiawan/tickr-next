@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: {
+    serverComponentsExternalPackages: ['yahoo-finance2'],
+  },
   reactStrictMode: true,
   typescript: {
     // Deploy tetap jalan meski ada minor TS warning
